@@ -1,0 +1,79 @@
+# ==========================
+# DATASETS (MANDATORY)
+# ==========================
+data/
+datasets/
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+
+# ==========================
+# MODEL WEIGHTS (MANDATORY)
+# ==========================
+models/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+
+# ==========================
+# GENERATED REPORTS
+# ==========================
+reports/*.geojson
+reports/*.html
+reports/*.png
+reports/*.jpg
+reports/*.jpeg
+
+# ==========================
+# JUPYTER NOTEBOOK OUTPUTS
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# PYTHON CACHE
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================
+# VIRTUAL ENVIRONMENTS
+# ==========================
+venv/
+env/
+ENV/
+.venv/
+
+# ==========================
+# IDE FILES
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# OPERATING SYSTEM FILES
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# LOG FILES
+# ==========================
+*.log
+
+# ==========================
+# STREAMLIT
+# ==========================
+.streamlit/secrets.toml
+
+# ==========================
+# TEMP FILES
+# ==========================
+temp/
+tmp/
