@@ -276,12 +276,12 @@ model: train xgboost baseline (fixes #8)
 graph: build knn graph (fixes #11)
 Author
 
-## Vatsal Dhuvad
+## HIMANSHU YADAV
 
  Data Science & Machine Learning Intern
 Infotact Solutions
 
- Gandhinagar, Gujarat, India
+ BEHROR , RAJASTHAN , India
 
 License
 
